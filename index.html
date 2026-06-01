@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6d28d9" />
+  <title>Briefing da Marca — Formulário</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <!-- Barra de progresso -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-name">Briefing da Marca</span>
+      </div>
+      <div class="progress-wrap" aria-hidden="true">
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+        <span class="progress-text" id="progressText">0%</span>
+      </div>
+    </header>
+
+    <!-- Tela de boas-vindas -->
+    <section class="card welcome" id="welcomeScreen">
+      <h1>Vamos construir a sua marca 💜</h1>
+      <p class="lead">
+        Já preenchemos as respostas com base no seu briefing. Agora é só
+        <strong>validar uma de cada vez</strong>: se concordar, é só continuar; se quiser
+        mudar algo, toque em <strong>Editar</strong>.
+      </p>
+      <ul class="welcome-list">
+        <li>✅ As respostas já vêm sugeridas — você só confirma</li>
+        <li>✏️ Quer mudar? Toque em “Editar” e ajuste o que quiser</li>
+        <li>💾 Tudo é salvo automaticamente neste aparelho</li>
+        <li>📄 No final, você baixa um arquivo pronto para usar</li>
+      </ul>
+      <div class="welcome-actions">
+        <button class="btn btn-primary" id="startBtn">Começar</button>
+        <button class="btn btn-ghost hidden" id="resumeBtn">Continuar de onde parei</button>
+      </div>
+      <p class="muted small">Não precisa de login nem senha. Leva cerca de 15–20 minutos.</p>
+    </section>
+
+    <!-- Tela das perguntas -->
+    <section class="card step hidden" id="stepScreen">
+      <div class="step-meta">
+        <span class="phase-tag" id="phaseTag"></span>
+        <span class="step-count" id="stepCount"></span>
+      </div>
+      <h2 class="question" id="questionText"></h2>
+      <p class="hint" id="questionHint"></p>
+      <div class="banner hidden" id="suggestionBanner"></div>
+      <div class="field" id="fieldContainer"></div>
+      <p class="error hidden" id="errorMsg">Por favor, responda antes de continuar.</p>
+      <div class="step-actions">
+        <button class="btn btn-ghost" id="backBtn">← Voltar</button>
+        <button class="btn btn-primary" id="nextBtn">Continuar →</button>
+      </div>
+    </section>
+
+    <!-- Tela final -->
+    <section class="card done hidden" id="doneScreen">
+      <div class="done-emoji">🎉</div>
+      <h1>Tudo pronto!</h1>
+      <p class="lead">Obrigado por preencher com tanto carinho. Agora é só baixar o seu arquivo.</p>
+      <div class="done-actions">
+        <button class="btn btn-primary" id="downloadMdBtn">⬇️ Baixar arquivo .md</button>
+        <button class="btn btn-ghost" id="copyBtn">📋 Copiar texto</button>
+      </div>
+      <details class="preview">
+        <summary>Ver prévia do conteúdo</summary>
+        <pre id="previewArea"></pre>
+      </details>
+      <div class="done-secondary">
+        <button class="btn btn-link" id="reviewBtn">Revisar respostas</button>
+        <button class="btn btn-link danger" id="resetBtn">Recomeçar do zero</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
