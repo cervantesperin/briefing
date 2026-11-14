@@ -34,3 +34,9 @@ script.js    → perguntas, navegação e geração do .md
 ```
 
 Sem dependências externas (apenas a fonte Inter via Google Fonts).
+
+## Stream Kit — Livekit
+
+O protótipo da plataforma de kits para streamers está em [`stream-kit/`](./stream-kit/README.md), associado à [issue #1](https://github.com/cervantesperin/briefing/issues/1).
+
+Esse projeto tem execução local e documentação próprias. O formulário de briefing da raiz continua independente. As próximas mudanças no Stream Kit serão desenvolvidas localmente e publicadas no site somente quando solicitado.
